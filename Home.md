@@ -2,9 +2,35 @@
 
 ##Functional Quality
 
+Functional quality means that the software correctly performs the tasks it’s intended to do for its users. Among the
+attributes of functional quality are:
+
+     * Meeting the specified requirements. Whether they come from the project’s sponsors or the software’s
+intended users, meeting requirements is the sine qua non of functional quality. In some cases, this might even
+include compliance with applicable laws and regulations. And since requirements commonly change 
+throughout the development process, achieving this goal requires the development team to understand and
+implement the correct requirements throughout, not just those initially defined for the project.
+     * Creating software that has few defects. Among these are bugs that reduce the software’s reliability,
+compromise its security, or limit its functionality. Achieving zero defects is too much to ask for most projects,
+but users are rarely happy with software they perceive as buggy.
+     * Good enough performance. From a user’s point of view, there’s no such thing as a good, slow application.
+     * Ease of learning and ease of use. To its users, the software’s user interface is the application, and so these
+attributes of functional quality are most commonly provided by an effective interface and a well-thought-out
+user workflow. The aesthetics of the interface—how beautiful it is—can also be important, especially in
+consumer applications.
+
+Software testing commonly focuses on functional quality. All of the characteristics just listed can be tested, at least
+to some degree, and so a large part of ensuring functional quality boils down to testing. 
+
+The second aspect of software quality, structural quality, means that the code itself is well structured. Unlike
+functional quality, structural quality is hard to test for (although there are tools to help measure it, as described
+later). The attributes of this type of quality include:
+
+
+
 ##Structural Quality
 
 ##Process Quality
 
 ###References 
-[THE THREE ASPECTS OF SOFTWARE QUALITY](http://www.davidchappell.com/writing/white_papers/The_Three_Aspects_of_Software_Quality_v1.0-Chappell.pdf)
+[The Three Aspects of Software Quality](http://www.davidchappell.com/writing/white_papers/The_Three_Aspects_of_Software_Quality_v1.0-Chappell.pdf)
