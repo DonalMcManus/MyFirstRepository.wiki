@@ -10,11 +10,14 @@ intended users, meeting requirements is the sine qua non of functional quality. 
 include compliance with applicable laws and regulations. And since requirements commonly change 
 throughout the development process, achieving this goal requires the development team to understand and
 implement the correct requirements throughout, not just those initially defined for the project.
-     * Creating software that has few defects. Among these are bugs that reduce the software’s reliability,
+     
+* Creating software that has few defects. Among these are bugs that reduce the software’s reliability,
 compromise its security, or limit its functionality. Achieving zero defects is too much to ask for most projects,
 but users are rarely happy with software they perceive as buggy.
-     * Good enough performance. From a user’s point of view, there’s no such thing as a good, slow application.
-     * Ease of learning and ease of use. To its users, the software’s user interface is the application, and so these
+     
+* Good enough performance. From a user’s point of view, there’s no such thing as a good, slow application.
+
+ * Ease of learning and ease of use. To its users, the software’s user interface is the application, and so these
 attributes of functional quality are most commonly provided by an effective interface and a well-thought-out
 user workflow. The aesthetics of the interface—how beautiful it is—can also be important, especially in
 consumer applications.
