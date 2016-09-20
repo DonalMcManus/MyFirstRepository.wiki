@@ -1,5 +1,6 @@
 #The Concept of Quality in Software
 
+![Software](http://www.mytimemanagement.com/images/time_management_software_full_14177545.jpg)
 ##Functional Quality
 
 Functional quality means that the software correctly performs the tasks it’s intended to do for its users. Among the
